@@ -1,0 +1,61 @@
+/* Balance.css */
+.balance-card {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.balance-card h2 {
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.balance-card h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.balance-card .positive {
+  color: #4caf50;
+}
+
+.balance-card .negative {
+  color: #f44336;
+}
+
+.balance-details {
+  display: flex;
+  justify-content: space-around;
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.income-section, .expense-section {
+  text-align: center;
+}
+
+.income-section h3, .expense-section h3 {
+  font-size: 0.9rem;
+  margin-bottom: 5px;
+  color: #7f8c8d;
+}
+
+.amount.income {
+  color: #4caf50;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.amount.expense {
+  color: #f44336;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.divider {
+  width: 1px;
+  background: #ddd;
+}
